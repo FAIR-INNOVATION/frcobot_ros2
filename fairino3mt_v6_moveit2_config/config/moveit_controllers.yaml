@@ -4,18 +4,16 @@ moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControll
 
 moveit_simple_controller_manager:
   controller_names:
-    - fairino3mt_controller
+    - arm_controller
 
-  fairino3mt_controller:
+  arm_controller:
     type: FollowJointTrajectory
-    action_ns: follow_joint_trajectory
-    default: true
     joints:
-      - joint1
-      - joint2
-      - joint3
-      - joint4
-      - joint5
-      - joint6
+      - j1
+      - j2
+      - j3
+      - j4
+      - j5
+      - j6
     action_ns: follow_joint_trajectory
     default: true
