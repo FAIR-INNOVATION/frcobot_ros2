@@ -1,13 +1,13 @@
 moveit_setup_assistant_config:
   urdf:
     package: fairino_description
-    relative_path: urdf/fairino3_mt_v6.urdf
+    relative_path: urdf/fr3mt.urdf
   srdf:
-    relative_path: config/fairino3mt_v6_robot.srdf
+    relative_path: config/fr3mt.srdf
   package_settings:
-    author_name: litao
-    author_email: litao@frtech.fr
-    generated_timestamp: 1721270669
+    author_name: fa
+    author_email: fa@123.com
+    generated_timestamp: 1797321828
   control_xacro:
     command:
       - position

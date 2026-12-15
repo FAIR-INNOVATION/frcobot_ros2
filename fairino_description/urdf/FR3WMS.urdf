@@ -26,7 +26,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/base_link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/base_link.dae" />
       </geometry>
       <material
         name="">
@@ -40,7 +40,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/base_link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/base_link.STL" />
       </geometry>
     </collision>
   </link>
@@ -66,7 +66,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/shoulder_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/shoulder_Link.dae" />
       </geometry>
       <material
         name="">
@@ -80,7 +80,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/shoulder_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/shoulder_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -108,10 +108,10 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-3.0543"
+      soft_upper_limit="3.0543"
+      k_position="15"
+      k_velocity="10" />
   </joint>
   <link
     name="upperarm_Link">
@@ -135,7 +135,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/upperarm_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/upperarm_Link.dae" />
       </geometry>
       <material
         name="">
@@ -149,7 +149,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/upperarm_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/upperarm_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -177,10 +177,10 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-4.6251"
+      soft_upper_limit="1.4835"
+      k_position="15"
+      k_velocity="10" />
   </joint>
   <link
     name="forearm_Link">
@@ -204,7 +204,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/forearm_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/forearm_Link.dae" />
       </geometry>
       <material
         name="">
@@ -218,7 +218,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/forearm_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/forearm_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -246,10 +246,10 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-2.7925"
+      soft_upper_limit="2.7925"
+      k_position="15"
+      k_velocity="10" />
   </joint>
   <link
     name="wrist1_Link">
@@ -273,7 +273,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/wrist1_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/wrist1_Link.dae" />
       </geometry>
       <material
         name="">
@@ -287,7 +287,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/wrist1_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/wrist1_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -315,10 +315,10 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-4.6251"
+      soft_upper_limit="1.4835"
+      k_position="15"
+      k_velocity="10" />
   </joint>
   <link
     name="wrist2_Link">
@@ -342,7 +342,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/wrist2_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/wrist2_Link.dae" />
       </geometry>
       <material
         name="">
@@ -356,7 +356,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/wrist2_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/wrist2_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -384,10 +384,10 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-3.0543"
+      soft_upper_limit="3.0543"
+      k_position="15"
+      k_velocity="10" />
   </joint>
   <link
     name="wrist3_Link">
@@ -411,7 +411,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/visual/wrist3_Link.dae" />
+          filename="package://fairino_description/meshes/FR3WMS/visual/wrist3_Link.dae" />
       </geometry>
       <material
         name="">
@@ -425,7 +425,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="../meshes/FR3WMS/collision/wrist3_Link.STL" />
+          filename="package://fairino_description/meshes/FR3WMS/collision/wrist3_Link.STL" />
       </geometry>
     </collision>
   </link>
@@ -453,78 +453,9 @@
       damping="0"
       friction="0" />
     <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
-  </joint>
-  <!-- <link
-    name="tool_Link">
-    <inertial>
-      <origin
-        xyz="0.27731 0.080736 -0.13859"
-        rpy="0 0 0" />
-      <mass
-        value="19.597" />
-      <inertia
-        ixx="0.11735"
-        ixy="-0.0048198"
-        ixz="0.027927"
-        iyy="0.9281"
-        iyz="-0.001135"
-        izz="0.89898" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/FR3WMS/visual/tool_Link.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="1 1 1 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="../meshes/FR3WMS/collision/tool_Link.STL" />
-      </geometry>
-    </collision>
-  </link> -->
-  <joint
-    name="tool"
-    type="fixed">
-    <origin
-      xyz="0 -0.00038104 0.1"
-      rpy="0 0 0" />
-    <parent
-      link="wrist3_Link" />
-    <child
-      link="tool_Link" />
-    <axis
-      xyz="0 0 0" />
-    <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-    <calibration
-      rising="0"
-      falling="0" />
-    <dynamics
-      damping="0"
-      friction="0" />
-    <safety_controller
-      soft_upper="0"
-      soft_lower="0"
-      k_position="0"
-      k_velocity="0" />
+      soft_lower_limit="-6.2832"
+      soft_upper_limit="6.2832"
+      k_position="15"
+      k_velocity="10" />
   </joint>
 </robot>
