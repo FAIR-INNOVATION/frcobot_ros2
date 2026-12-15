@@ -1,0 +1,40 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/fairino/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages",
+        "/home/fairino/moveit2_ws/install/srdfdom/local/lib/python3.10/dist-packages",
+        "/home/fairino/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages",
+        "/home/fairino/moveit2_ws/install/launch_param_builder/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/rqt_joint_trajectory_controller",
+        "/home/fairino/ros2_control_ws/install/rqt_joint_trajectory_controller/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/rqt_controller_manager",
+        "/home/fairino/ros2_control_ws/install/rqt_controller_manager/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/ros2controlcli",
+        "/home/fairino/ros2_control_ws/install/ros2controlcli/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/ros2_controllers_test_nodes",
+        "/home/fairino/ros2_control_ws/install/ros2_controllers_test_nodes/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/install/controller_manager/local/lib/python3.10/dist-packages",
+        "/home/fairino/ros2_control_ws/install/controller_manager_msgs/local/lib/python3.10/dist-packages",
+        "/home/fairino/ros2_control_ws/install/control_msgs/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/fairino/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages",
+        "/home/fairino/moveit2_ws/install/srdfdom/local/lib/python3.10/dist-packages",
+        "/home/fairino/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages",
+        "/home/fairino/moveit2_ws/install/launch_param_builder/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/rqt_joint_trajectory_controller",
+        "/home/fairino/ros2_control_ws/install/rqt_joint_trajectory_controller/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/rqt_controller_manager",
+        "/home/fairino/ros2_control_ws/install/rqt_controller_manager/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/ros2controlcli",
+        "/home/fairino/ros2_control_ws/install/ros2controlcli/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/build/ros2_controllers_test_nodes",
+        "/home/fairino/ros2_control_ws/install/ros2_controllers_test_nodes/lib/python3.10/site-packages",
+        "/home/fairino/ros2_control_ws/install/controller_manager/local/lib/python3.10/dist-packages",
+        "/home/fairino/ros2_control_ws/install/controller_manager_msgs/local/lib/python3.10/dist-packages",
+        "/home/fairino/ros2_control_ws/install/control_msgs/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

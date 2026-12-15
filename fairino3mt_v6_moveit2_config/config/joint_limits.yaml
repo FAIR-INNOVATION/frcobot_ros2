@@ -8,33 +8,33 @@ default_acceleration_scaling_factor: 0.1
 # Specific joint properties can be changed with the keys [max_position, min_position, max_velocity, max_acceleration]
 # Joint limits can be turned off with [has_velocity_limits, has_acceleration_limits]
 joint_limits:
-  joint1:
+  j1:
     has_velocity_limits: true
-    max_velocity: 2.6179999999999999
+    max_velocity: 3.1499999999999999
     has_acceleration_limits: false
     max_acceleration: 0
-  joint2:
+  j2:
     has_velocity_limits: true
-    max_velocity: 2.6179999999999999
+    max_velocity: 3.1499999999999999
     has_acceleration_limits: false
     max_acceleration: 0
-  joint3:
+  j3:
     has_velocity_limits: true
-    max_velocity: 2.6179999999999999
+    max_velocity: 3.1499999999999999
     has_acceleration_limits: false
     max_acceleration: 0
-  joint4:
+  j4:
     has_velocity_limits: true
-    max_velocity: 3.141
+    max_velocity: 3.2000000000000002
     has_acceleration_limits: false
     max_acceleration: 0
-  joint5:
+  j5:
     has_velocity_limits: true
-    max_velocity: 3.141
+    max_velocity: 3.2000000000000002
     has_acceleration_limits: false
     max_acceleration: 0
-  joint6:
+  j6:
     has_velocity_limits: true
-    max_velocity: 3.141
+    max_velocity: 3.2000000000000002
     has_acceleration_limits: false
     max_acceleration: 0
