@@ -66,7 +66,8 @@ class robot_version_thread:public rclcpp::Node{
             "fairino_hardware_v3_9_9",
             "fairino_hardware_v4_0_0",
             "fairino_hardware_v4_0_1",
-            "fairino_hardware_v4_0_2"};//版本的名称
+            "fairino_hardware_v4_0_2",
+            "fairino_hardware_v4_0_3"};//版本的名称
 
 
     };
