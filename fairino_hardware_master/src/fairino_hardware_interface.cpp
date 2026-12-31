@@ -162,6 +162,9 @@ hardware_interface::CallbackReturn FairinoHardwareInterface::on_deactivate(const
 
 hardware_interface::return_type FairinoHardwareInterface::read(const rclcpp::Time& time,const rclcpp::Duration& period)
 {//从RTDE反馈数据中获取所需的位置，速度和扭矩信息
+    if(!_ptr_robot){//on_deactivate() has released the robot, or on_activate() has not run yet: nothing to read
+        return hardware_interface::return_type::OK;
+    }
     JointPos state_data;
     error_t returncode = _ptr_robot->GetActualJointPosDegree(1,&state_data);
     if(returncode == 0){
@@ -181,6 +184,9 @@ hardware_interface::return_type FairinoHardwareInterface::read(const rclcpp::Tim
 
 hardware_interface::return_type FairinoHardwareInterface::write(const rclcpp::Time& time,const rclcpp::Duration& period)
 {
+    if(!_ptr_robot){//ros2_control (Humble) also calls write() while the hardware is inactive
+        return hardware_interface::return_type::OK;
+    }
     if(_control_mode == 0){//位置控制模式
         if (std::any_of(&_jnt_position_command[0], &_jnt_position_command[5],\
             [](double c) { return not std::isfinite(c); })) {
